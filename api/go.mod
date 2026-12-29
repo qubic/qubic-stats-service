@@ -6,7 +6,7 @@ require (
 	github.com/ardanlabs/conf v1.5.0
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.32.0
 	github.com/jellydator/ttlcache/v3 v3.4.1
-	github.com/qubic/go-node-connector/v2 v2.4.1
+	github.com/qubic/go-node-connector/v2 v2.4.2
 	github.com/stretchr/testify v1.12.1
 	go.mongodb.org/mongo-driver/v2 v2.9.2
 	google.golang.org/genproto/googleapis/api v0.0.0-20261019180522-ce908d29299b
