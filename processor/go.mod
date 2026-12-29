@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/qubic/go-node-connector/v2 v2.4.0
+	github.com/qubic/go-node-connector/v2 v2.4.1
 	github.com/schollz/progressbar/v3 v3.19.1
 	github.com/stretchr/testify v1.12.1
 	go.mongodb.org/mongo-driver/v2 v2.9.2

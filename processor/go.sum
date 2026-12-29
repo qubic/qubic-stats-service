@@ -35,8 +35,8 @@ github.com/mitchellh/colorstring v0.0.0-20190213212951-d06e56a500db h1:62I3jR2Em
 github.com/mitchellh/colorstring v0.0.0-20190213212951-d06e56a500db/go.mod h1:l0dey0ia/Uv7NcFFVbCLtqEBQbrT4OCwCSKTEv6enCw=
 github.com/qubic/archive-query-service/legacy v0.0.0-20261021133424-3f58e5fee106 h1:UPIVOG/I/0QU7iowpmWjvkS3pmXm2dud1PHez8B5pdw=
 github.com/qubic/archive-query-service/legacy v0.0.0-20261021133424-3f58e5fee106/go.mod h1:nq3fxmPicPZH+uEa4+3NtsK2JBtcbK1fU72qhky0ZgA=
-github.com/qubic/go-node-connector/v2 v2.4.0 h1:gwv5nRya6Eg2i5ZifpHiWWXpTaeAcwWRYIxqEwzNGX8=
-github.com/qubic/go-node-connector/v2 v2.4.0/go.mod h1:CxPmPkUYc+EeZFmnw4CIy7H+cZez4eAhz5MsfSwT7CI=
+github.com/qubic/go-node-connector/v2 v2.4.1 h1:h5Xx71qrzIbbnjs3j33r+a+stT57ZtOzzMER1EH7f38=
+github.com/qubic/go-node-connector/v2 v2.4.1/go.mod h1:CxPmPkUYc+EeZFmnw4CIy7H+cZez4eAhz5MsfSwT7CI=
 github.com/qubic/go-schnorrq v1.2.0 h1:m1HXtr8155Ototanmiacn/UjHhe2ULNyxzMzAVeXVR4=
 github.com/qubic/go-schnorrq v1.2.0/go.mod h1:PzR4tOF8tWBAP2s924lHlomlPQP6c3+rQmnYMGls6M8=
 github.com/qubic/qubic-http v0.12.0 h1:GlixbMnH75ekGpkBPmQAygunY3d4vVRq1ZsXx52Lh4U=
